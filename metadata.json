@@ -1,0 +1,6 @@
+{
+  "name": "PrepDeck",
+  "description": "Upload JSON MCQ banks, create practice quizzes, track student progress, and climb the live leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
